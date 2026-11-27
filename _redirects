@@ -8,4 +8,13 @@
 /mebit/privacy/index.html            /mebit/privacy/      301!
 /mebit/support/index.html            /mebit/support/      301!
 /mebit/join/index.html               /mebit/join/         301!
+/mebit/capture/index.html            /mebit/capture/      301!
+/mebit/errand/index.html             /mebit/errand/       301!
 /privacy/index.html                  /privacy/            301!
+
+# Retired ZAGNALS gallery files (linked until 2026-06-27). Google still requests them.
+/assets/images/screenshots/01-home.png         /assets/images/screenshots/zag-01-message.png    301!
+/assets/images/screenshots/02-cue-white.png    /assets/images/screenshots/zag-01-message.png    301!
+/assets/images/screenshots/03-cue-amber.png    /assets/images/screenshots/zag-01-message.png    301!
+/assets/images/screenshots/04-clock-amber.png  /assets/images/screenshots/zag-02-clock.png      301!
+/assets/images/screenshots/05-countdown.png    /assets/images/screenshots/zag-03-countdown.png  301!
