@@ -1,6 +1,4 @@
 /* Mebit — self-hosted fonts (no third-party CDN, on-brand privacy) */
-@font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url('/mebit/fonts/dmserifdisplay-400.woff2') format('woff2');}
-@font-face{font-family:'DM Serif Display';font-style:italic;font-weight:400;font-display:swap;src:url('/mebit/fonts/dmserifdisplay-400italic.woff2') format('woff2');}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/mebit/fonts/dmsans-300.woff2') format('woff2');}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/mebit/fonts/dmsans-400.woff2') format('woff2');}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/mebit/fonts/dmsans-500.woff2') format('woff2');}
@@ -37,15 +35,15 @@
     z-index: 100;
     display: flex; align-items: center; justify-content: space-between;
     padding: 18px 48px;
-    background: rgba(250,250,248,0.88);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(0,0,0,0.06);
+    background: var(--white);
+    border-bottom: 1px solid rgba(0,0,0,0.08);
   }
   .nav-logo {
-    font-family: 'DM Serif Display', serif;
-    font-size: 22px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
     color: var(--ink);
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
   }
   .nav-logo span { color: var(--green); }
   .nav-links { display: flex; gap: 32px; align-items: center; }
@@ -69,24 +67,21 @@
 
   /* HERO */
   .hero {
-    min-height: 100vh;
+    min-height: 0;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 120px 48px 80px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 108px 48px 48px;
     position: relative;
     overflow: hidden;
   }
 
   .hero-rings {
-    position: absolute;
-    width: 700px; height: 700px;
-    top: 50%; left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    opacity: 0.13;
+    display: none;
   }
   .hero-rings circle {
     fill: none;
@@ -101,38 +96,39 @@
   }
 
   .hero-eyebrow {
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--green);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-mid);
     margin-bottom: 24px;
   }
 
   .hero-headline {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(52px, 8vw, 88px);
-    line-height: 1.0;
-    letter-spacing: -0.03em;
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(28px, 4vw, 36px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0;
     color: var(--ink);
     margin-bottom: 8px;
   }
   .hero-headline em {
-    font-style: italic;
+    font-style: normal;
     color: var(--green);
   }
 
   .hero-sub {
-    font-size: clamp(16px, 2.2vw, 20px);
+    font-size: 17px;
     color: var(--ink-mid);
     font-weight: 300;
     line-height: 1.6;
     max-width: 520px;
-    margin: 28px auto 48px;
+    margin: 12px 0 28px;
   }
 
   .hero-buttons {
-    display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+    display: flex; gap: 14px; justify-content: flex-start; flex-wrap: wrap;
   }
   .btn-primary {
     display: inline-flex; align-items: center; gap: 8px;
@@ -143,9 +139,9 @@
     font-size: 16px;
     font-weight: 500;
     text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
+    transition: background 0.2s;
   }
-  .btn-primary:hover { background: var(--green); transform: translateY(-1px); }
+  .btn-primary:hover { background: var(--green); }
   .btn-secondary {
     display: inline-flex; align-items: center;
     background: transparent;
@@ -172,8 +168,8 @@
   .demo-label {
     font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    letter-spacing: 0;
+    text-transform: none;
     color: var(--green);
     margin-bottom: 40px;
     text-align: center;
@@ -216,19 +212,20 @@
   .section-eyebrow {
     font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    letter-spacing: 0;
+    text-transform: none;
     color: var(--ink-light);
     text-align: center;
     margin-bottom: 16px;
   }
   .section-headline {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(32px, 4vw, 48px);
-    line-height: 1.1;
-    letter-spacing: -0.02em;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0;
     text-align: center;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
   }
 
   .circles-grid {
@@ -256,7 +253,7 @@
   .circle-card.green .circle-dot { background: var(--green); }
   .circle-card.yellow .circle-dot { background: var(--yellow); }
   .circle-card h3 {
-    font-family: 'DM Serif Display', serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 24px;
     margin-bottom: 12px;
     letter-spacing: -0.02em;
@@ -359,8 +356,9 @@
   }
   .privacy-inner { max-width: 560px; margin: 0 auto; }
   .privacy h2 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 36px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
     letter-spacing: -0.02em;
     margin-bottom: 16px;
   }
@@ -400,7 +398,7 @@
     justify-content: space-between;
   }
   footer .logo {
-    font-family: 'DM Serif Display', serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 18px;
     color: var(--ink);
   }
@@ -439,9 +437,9 @@
 
 /* ── Long-form doc (/mebit/privacy/) ── */
 .doc{max-width:720px;margin:0 auto;padding:120px 48px 80px;}
-.doc h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,52px);letter-spacing:-0.02em;margin-bottom:8px;}
+.doc h1{font-family:'DM Sans',sans-serif;font-size:30px;font-weight:500;letter-spacing:0;margin-bottom:8px;}
 .doc .updated{color:var(--ink-light);font-size:14px;margin-bottom:40px;}
-.doc h2{font-family:'DM Serif Display',serif;font-size:26px;letter-spacing:-0.01em;margin:40px 0 12px;color:var(--ink);}
+.doc h2{font-family:'DM Sans',sans-serif;font-size:20px;font-weight:500;letter-spacing:0;margin:32px 0 10px;color:var(--ink);}
 .doc p,.doc li{font-size:16px;color:var(--ink-mid);line-height:1.7;}
 .doc ul{padding-left:22px;margin-bottom:16px;}
 .doc li{margin-bottom:6px;}
