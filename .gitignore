@@ -3,4 +3,4 @@ node_modules/
 *.log
 
 # Local ops notes (infra IDs; do not publish)
-docs/website-ops.md
+docs/
